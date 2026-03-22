@@ -1,0 +1,195 @@
+body,html{
+    background-color: #F0F2F5;
+}
+
+#navbar{
+    background-color: #F0F2F5;
+    border-right: 1px solid rgba(32, 32, 32, 0.1);
+    color:black;
+}
+#navigation_btns{
+    background-color: #F0F2F5;
+    color:black;
+}
+.main_display,.airindex,.info,.data .bottom,.top_item{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.nav_pa{
+    color:black
+}
+#topbar{
+    color:black
+}
+.slider_item{
+    color:black;
+    background-color: #F0F2F5;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.infos_box{
+    color:black;
+    background-color: #F0F2F5;
+    border:1px solid rgba(32, 32, 32, 0.05);
+}
+.info_item{
+    color:black;
+    background-color: #F0F2F5;
+    border:1px solid rgba(32, 32, 32, 0.05);
+}
+.slider_time,.slider_temp,.slider_condition{
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.05);
+}
+#location_button{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#location_button:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+}
+#profile_button{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#city_search{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.nav_btn svg {
+
+  stroke: black;
+  opacity: 0.8;
+}
+#dashboard_svg {
+  stroke: rgb(110, 109, 109);
+  opacity: 1;
+  fill:black;
+
+}
+.blue{
+    opacity: 0.5;
+}
+.purple{
+    opacity: 0.5;
+}
+.dropdown{
+    background-color: rgba(255, 255, 255,1);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+    box-shadow: 0 2px 5px rgba(32, 32, 32, 0.1);
+}
+#profile_completion{
+    background-color: #f0f2f5c2;
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#completion-status{
+    background-color:rgba(32, 32, 32, 0.212) ;
+}
+.location_dropdown{
+    background-color: rgba(255, 255, 255,1);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+    box-shadow: 0 2px 5px rgba(32, 32, 32, 0.1);
+}
+.location-header{
+    color:black;
+}
+.city-item{
+    background-color: rgba(255, 255, 255,1);
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.city-item p{
+    color:black
+}
+#add_city_btn{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#settings_main{
+    background-color: rgba(255, 255, 255,1);
+    color:black;
+
+}
+#settings{
+    background-color: rgba(255, 255, 255,1);
+    color:black;
+}
+
+#settings_navigation li{
+    background-color: #F0F2F5;
+     border:1px solid rgba(32, 32, 32, 0.1);
+    color:black;
+    margin:5px 0;
+}
+#settings_pane{
+    background-color: rgba(255, 255, 255,1);
+    border-radius: 25px;
+    color:black;
+}
+#display,#theme,#account,#city{
+    color:black
+}
+#display h2,#theme h2,#account h2,#city h2{
+    color:black
+}
+#display_settings_main li,#theme_settings_main li,#account_settings_main li,#city_settings_main li{
+    color:black;
+    background-color: #F0F2F5 !important;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#display_settings_main li select,#theme_settings_main li select,#account_settings_main li select,#city_settings_main li select{
+    background-color:  rgba(255, 255, 255,1) !important;
+    color:black;
+}
+#display_settings_main li select option,#theme_settings_main li select option,#account_settings_main li select option,#city_settings_main li select option{
+    background-color:  rgba(255, 255, 255,1) !important;
+    color:black;
+}
+.close_btn{
+    background-color: #F0F2F5 !important;
+    color:black !important;
+    border:1px solid rgba(32, 32, 32, 0.1);
+    border-radius: 5px;
+}
+
+.forecast_item{
+    background-color: rgba(255, 255, 255, 0.7);
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.day-card{
+    background-color: #F0F2F5 ;
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+.day-card.today{
+    background-color: #F0F2F5 ;
+    color:black;
+}
+.itembar{
+    background: rgb(252, 252, 252) !important;
+    border: none;
+    width:10px;
+}
+.itembar_container{
+    border:none;
+    width: 10px;
+}
+.other_city{
+    background-color: #F0F2F5;
+    color:black;
+    border:1px solid rgba(32, 32, 32, 0.1);
+}
+#weatherChart  x-axis .tick text {
+
+    fill:black !important;
+}
+#topbar{
+    background-color: #F0F2F5;
+}
